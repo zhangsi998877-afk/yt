@@ -1,0 +1,292 @@
+/* Independent project showcase for the self-developed Leqixiang English platform. */
+
+.site-page .project-showcase-section {
+  position: relative;
+  z-index: 5;
+  padding: clamp(90px, 9vw, 138px) 0;
+  overflow: hidden;
+  border-top: 1px solid rgba(234, 237, 225, 0.07);
+  background:
+    radial-gradient(circle at 88% 8%, rgba(89, 157, 232, 0.1), transparent 28rem),
+    radial-gradient(circle at 10% 86%, rgba(255, 177, 60, 0.075), transparent 26rem),
+    #07100f !important;
+}
+
+.site-page .project-showcase-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 390px);
+  align-items: end;
+  gap: 48px;
+  margin-bottom: clamp(36px, 4.5vw, 56px);
+}
+
+.site-page .project-showcase-head .section-kicker {
+  margin-bottom: 16px;
+  color: #8fc2ff;
+}
+
+.site-page .project-showcase-head h2 {
+  margin: 0;
+  color: var(--portfolio-paper);
+  font-size: clamp(2.7rem, 5vw, 5.1rem);
+  font-weight: 740;
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+  text-wrap: balance;
+}
+
+.site-page .project-showcase-head h2 span {
+  color: transparent;
+  -webkit-text-stroke: 1.25px rgba(143, 194, 255, 0.78);
+}
+
+.site-page .project-showcase-head > p {
+  max-width: 25rem;
+  margin: 0 0 4px;
+  color: rgba(224, 230, 220, 0.62);
+  font-size: 0.96rem;
+  line-height: 1.9;
+}
+
+.site-page .project-poster {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(239, 238, 227, 0.18);
+  border-radius: 28px;
+  background: #fff8ea;
+  box-shadow: 0 34px 88px rgba(0, 0, 0, 0.34);
+  isolation: isolate;
+}
+
+.site-page .project-poster::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.32);
+  pointer-events: none;
+}
+
+.site-page .project-poster img {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.site-page .project-poster:hover img {
+  transform: scale(1.012);
+}
+
+.site-page .project-poster__open {
+  position: absolute;
+  z-index: 2;
+  right: 24px;
+  bottom: 24px;
+  display: inline-flex;
+  height: 42px;
+  align-items: center;
+  gap: 9px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: #10278f;
+  color: #fff;
+  box-shadow: 0 12px 26px rgba(16, 39, 143, 0.26);
+  font-size: 0.8rem;
+  font-weight: 650;
+  transition: transform 220ms ease, background 220ms ease;
+}
+
+.site-page .project-poster__open b {
+  color: #ffb43f;
+  font-size: 0.9rem;
+}
+
+.site-page .project-poster:hover .project-poster__open {
+  background: #1732aa;
+  transform: translateY(-3px);
+}
+
+.site-page .project-showcase-info {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: clamp(34px, 5vw, 68px);
+  margin-top: clamp(32px, 4vw, 48px);
+}
+
+.site-page .project-showcase-intro .section-kicker {
+  margin-bottom: 12px;
+  color: #8fc2ff;
+}
+
+.site-page .project-showcase-intro h3 {
+  margin: 0;
+  color: var(--portfolio-paper);
+  font-size: clamp(1.55rem, 2.35vw, 2.15rem);
+  font-weight: 680;
+  line-height: 1.28;
+  letter-spacing: -0.035em;
+}
+
+.site-page .project-showcase-intro > p:not(.section-kicker) {
+  margin: 15px 0 0;
+  color: rgba(224, 230, 220, 0.62);
+  font-size: 0.9rem;
+  line-height: 1.88;
+}
+
+.site-page .project-showcase-intro > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(143, 194, 255, 0.42);
+  color: var(--portfolio-paper);
+  font-family: var(--app-font-mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  transition: color 180ms ease, border-color 180ms ease;
+}
+
+.site-page .project-showcase-intro > a span {
+  color: #8fc2ff;
+  font-family: var(--app-font-sans);
+  font-size: 0.73rem;
+  font-weight: 600;
+}
+
+.site-page .project-showcase-intro > a:hover {
+  border-bottom-color: var(--portfolio-paper);
+  color: #fff;
+}
+
+.site-page .project-highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.site-page .project-highlight-card {
+  position: relative;
+  min-height: 180px;
+  padding: 21px 20px 20px;
+  border: 1px solid rgba(232, 236, 224, 0.09);
+  border-radius: 18px;
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.035), transparent 52%),
+    rgba(8, 20, 18, 0.82);
+}
+
+.site-page .project-highlight-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 20px;
+  width: 32px;
+  height: 2px;
+  border-radius: 999px;
+  background: #8fc2ff;
+  opacity: 0.72;
+}
+
+.site-page .project-highlight-card:nth-child(2)::before,
+.site-page .project-highlight-card:nth-child(4)::before {
+  background: #ffb43f;
+}
+
+.site-page .project-highlight-card > span {
+  color: #8fc2ff;
+  font-family: var(--app-font-mono);
+  font-size: 0.66rem;
+  line-height: 1.3;
+  letter-spacing: 0.08em;
+}
+
+.site-page .project-highlight-card:nth-child(2) > span,
+.site-page .project-highlight-card:nth-child(4) > span {
+  color: #ffca72;
+}
+
+.site-page .project-highlight-card h4 {
+  margin: 18px 0 9px;
+  color: var(--portfolio-paper);
+  font-size: 1.06rem;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.site-page .project-highlight-card p {
+  margin: 0;
+  color: rgba(222, 228, 216, 0.56);
+  font-size: 0.76rem;
+  line-height: 1.72;
+}
+
+@media (max-width: 900px) {
+  .site-page .project-showcase-head {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 22px;
+  }
+
+  .site-page .project-showcase-head > p {
+    max-width: 36rem;
+    margin: 0;
+  }
+
+  .site-page .project-showcase-info {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-page .project-showcase-section {
+    padding: 78px 0;
+  }
+
+  .site-page .project-showcase-head h2 {
+    font-size: clamp(2.15rem, 10.2vw, 3rem);
+  }
+
+  .site-page .project-showcase-head > p {
+    font-size: 0.92rem;
+  }
+
+  .site-page .project-poster {
+    border-radius: 17px;
+  }
+
+  .site-page .project-poster__open {
+    right: 11px;
+    bottom: 11px;
+    height: 34px;
+    padding: 0 13px;
+    font-size: 0.68rem;
+  }
+
+  .site-page .project-showcase-intro h3 {
+    font-size: 1.55rem;
+  }
+
+  .site-page .project-highlight-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-page .project-highlight-card {
+    min-height: 0;
+    padding: 20px 18px;
+  }
+
+  .site-page .section-nav {
+    max-width: calc(100vw - 20px);
+    overflow-x: auto;
+  }
+}
